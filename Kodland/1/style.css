@@ -1,0 +1,54 @@
+h1 {
+    color: crimson;
+}
+
+.title-second { 
+    color: goldenrod;
+}
+
+#title-world { 
+    color: darkslateblue;
+}
+
+.description {
+    color:  burlywood;
+}
+
+body {
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+}
+
+header {
+    background-color: cornflowerblue;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.headerInner {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav {
+    width: 30%;
+}
+
+ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}

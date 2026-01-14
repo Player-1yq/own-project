@@ -1,0 +1,49 @@
+.palette {
+    display: flex;
+    height: calc(100vh - 64px - 64px);
+}
+.color-block {
+    display: flex;
+    justify-content: center;
+    background-color: blue;
+    align-items: center;
+    height: 100%;
+    width: 20%  ;
+}
+
+.color-name {
+    background-color: white;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    margin-left: 16px;
+    margin-right: 16px;
+    height: 64px;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 16px;
+    margin-left: 16px;
+    height: 64px;
+}
+
+.btn {
+    height: 42px;
+    border: 1px solid #9a9ea5;
+    background-color: white;
+    border-radius: 35px;
+    padding: 0 14px;
+
+}
